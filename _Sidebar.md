@@ -1,2 +1,0 @@
-### Pages:
-* #### Example #1
