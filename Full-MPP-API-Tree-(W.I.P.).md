@@ -29,7 +29,7 @@
       - ##### [initialized]() *[ `Integer` ]*
       - ##### [keys]() *[ ` Object ` ]*
       - ##### [loading]() *[ `Object` ]*
-      - ##### [packs]() *[ `Object` ]*
+      - ##### [packs]() *[ `Array` ]*
       - ##### [piano]() *[ `Piano / Object` ]*
       - ##### [soundSelection]() *[ `String` ]*
 ***
