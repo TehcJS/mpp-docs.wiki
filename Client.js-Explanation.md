@@ -1,3 +1,0 @@
-# Client.js Explanation
-## Chapter 1 - Core Understanding
-### This page has yet to be created/finished...
